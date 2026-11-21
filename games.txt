@@ -1,1 +1,1 @@
-
+bait-chaos-beta	Bait Chaos - Beta	A fishing simulator with some extras	1	bait_chaos.exe	https://github.com/SoundStorm-Entertainment/SoundStorm-Gallery/releases/download/bait-chaos-beta-v1/bait-chaos-beta.zip	
